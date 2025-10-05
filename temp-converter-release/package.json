@@ -1,0 +1,12 @@
+{
+  "name": "temp-converter-cli",
+  "version": "1.0.0",
+  "description": "Temperature converter with SQLite audit logs",
+  "main": "index.js",
+  "bin": {
+    "temp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}
